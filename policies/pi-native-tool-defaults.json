@@ -1,0 +1,8 @@
+{
+  "nativeTools": [
+    { "family": "workspace", "origin": "native", "tools": ["read", "grep", "find", "ls"], "roles": ["executor", "preplanning", "result_work"], "reason": "Read pinned workspace evidence." },
+    { "family": "shell", "origin": "native", "tools": ["bash"], "roles": ["executor", "preplanning", "result_work"], "reason": "Inspect the workspace in a read-only preplanning shell or run a bound command." },
+    { "family": "workspace_changes", "origin": "native", "tools": ["write", "edit"], "roles": ["executor", "result_work"], "reason": "Execute an explicitly bound operation inside a confined process." }
+  ],
+  "nativeRoleDefaults": { "preplanning": { "add": ["write", "edit"], "remove": ["bash"] } }
+}

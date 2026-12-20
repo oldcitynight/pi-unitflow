@@ -1,0 +1,70 @@
+{
+  "name": "pi-unitflow",
+  "version": "0.1.0-rc2",
+  "description": "Level-1 Pi coding-agent host plugin for UnitFlowCore with native TUI widgets, 10-slot compatibility lines, and optional loopback-guarded Companion Web UI",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "keywords": [
+    "unitflow",
+    "pi",
+    "pi-coding-agent",
+    "workflow",
+    "plugin",
+    "sandbox",
+    "audit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oldcitynight/pi-unitflow.git"
+  },
+  "homepage": "https://github.com/oldcitynight/pi-unitflow#readme",
+  "bugs": {
+    "url": "https://github.com/oldcitynight/pi-unitflow/issues"
+  },
+  "os": [
+    "linux",
+    "win32",
+    "darwin"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./host": "./adapter/pi-host.mjs",
+    "./web-ui": "./adapter/web-ui-companion.mjs",
+    "./package.json": "./package.json",
+    "./extension": "./index.mjs"
+  },
+  "main": "./index.mjs",
+  "dependencies": {
+    "unitflow-core": "^0.1.0-rc2",
+    "zod": "4.6.7",
+    "undici": "8.11.2"
+  },
+  "optionalDependencies": {
+    "koffi": "^3.1.1",
+    "@microsoft/mxc-sdk": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.1.0 <2.0.0"
+  },
+  "files": [
+    "index.mjs",
+    "adapter",
+    "platform",
+    "compat",
+    "policies",
+    "PI-COMPATIBILITY.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./index.mjs"
+    ]
+  }
+}
